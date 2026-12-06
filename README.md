@@ -2,7 +2,7 @@
 
 A little garden made of light, built just for you.
 
-## ✨ [Open it here](https://YOUR-USERNAME.github.io/for-sarakshi/)
+## ✨ [Open it here](https://arya605-th.github.io/botanical-flowers/)
 
 Works best in Chrome, Safari or Edge, on your phone or on a computer.
 The first few seconds it says *"gathering flowers"*. Give it a moment, it's worth it.
